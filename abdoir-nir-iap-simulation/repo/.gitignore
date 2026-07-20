@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.numba_cache/
+.venv/
+venv/
+env/
+*.png
+*.csv
+*.npz
+results/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
